@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="460.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ru.ibragimov.z3.HelloController">
+    <children>
+        <BorderPane prefHeight="360.0" prefWidth="420.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="20.0">
+            <top>
+                <VBox spacing="10.0" BorderPane.alignment="CENTER">
+                    <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                    </padding>
+                    <children>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Label text="Масса конфет X (кг):" />
+                                <TextField fx:id="xField" promptText="Введите число" />
+                            </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Label text="Стоимость конфет A (руб.):" />
+                                <TextField fx:id="aField" promptText="Введите число" />
+                            </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Label text="Масса ирисок Y (кг):" />
+                                <TextField fx:id="yField" promptText="Введите число" />
+                            </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Label text="Стоимость ирисок B (руб.):" />
+                                <TextField fx:id="bField" promptText="Введите число" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </top>
+            <center>
+                <HBox BorderPane.alignment="CENTER">
+                    <children>
+                        <Button fx:id="calcButton" mnemonicParsing="false" onAction="#onCalculateAction" text="Вычислить" />
+                    </children>
+                    <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                    </padding>
+                </HBox>
+            </center>
+            <bottom>
+                <VBox spacing="5.0" BorderPane.alignment="CENTER">
+                    <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                    </padding>
+                    <children>
+                        <Label fx:id="chocoLabel" text="1 кг конфет:" />
+                        <Label fx:id="toffeeLabel" text="1 кг ирисок:" />
+                        <Label fx:id="ratioLabel" text="Конфеты дороже ирисок в:" />
+                    </children>
+                </VBox>
+            </bottom>
+        </BorderPane>
+    </children>
+</AnchorPane>
