@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ru.ibragimov.marathonskills.controller.Controller5">
+    <children>
+        <BorderPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <top>
+                <HBox alignment="CENTER_LEFT" prefHeight="60.0" style="-fx-background-color: #505050;" BorderPane.alignment="CENTER">
+                    <children>
+                        <Button fx:id="bckBtn" mnemonicParsing="false" prefHeight="32.0" prefWidth="80.0" style="-fx-background-radius: 5;" text="Назад">
+                            <font>
+                                <Font size="13.0" />
+                            </font>
+                        </Button>
+                        <Label text="MARATHON SKILLS 2016" textFill="WHITE">
+                            <font>
+                                <Font name="System Bold" size="22.0" />
+                            </font>
+                            <HBox.margin>
+                                <Insets left="30.0" right="305.0" />
+                            </HBox.margin>
+                        </Label>
+                        <Button fx:id="outBtn" mnemonicParsing="false" prefHeight="32.0" prefWidth="80.0" style="-fx-background-radius: 5;" text="Logout">
+                            <font>
+                                <Font size="13.0" />
+                            </font>
+                        </Button>
+                    </children>
+                    <padding>
+                        <Insets left="10.0" right="10.0" />
+                    </padding>
+                </HBox>
+            </top>
+            <center>
+                <VBox alignment="TOP_CENTER" spacing="10.0" style="-fx-background-color: #FFFFFF;" BorderPane.alignment="CENTER">
+                    <children>
+                        <Label text="Регистрация на марафон" textFill="#505050">
+                            <font>
+                                <Font size="22.0" />
+                            </font>
+                        </Label>
+                        <Label text="Пожалуйста заполните всю информацию, чтобы зарегистрироваться на Skills&#10;Marathon 2016 проводимом в Москве, Russia. С вами свяжутся после&#10;регистрации для уточнения оплаты и другой информации." textAlignment="CENTER" textFill="#505050">
+                            <font>
+                                <Font size="13.0" />
+                            </font>
+                        </Label>
+                        <HBox alignment="TOP_CENTER" spacing="45.0">
+                            <children>
+                                <VBox prefWidth="350.0" spacing="12.0">
+                                    <children>
+                                        <Label text="Вид марафона" textFill="#787878">
+                                            <font>
+                                                <Font name="System Bold" size="16.0" />
+                                            </font>
+                                        </Label>
+                                        <VBox spacing="8.0">
+                                            <children>
+                                                <CheckBox mnemonicParsing="false" selected="true" text="42km Полный марафон ($145)" textFill="#505050">
+                                                    <font>
+                                                        <Font size="13.0" />
+                                                    </font>
+                                                </CheckBox>
+                                                <CheckBox mnemonicParsing="false" text="21km Полумарафон ($75)" textFill="#505050">
+                                                    <font>
+                                                        <Font size="10.0" />
+                                                    </font>
+                                       <VBox.margin>
+                                          <Insets left="5.0" />
+                                       </VBox.margin>
+                                                </CheckBox>
+                                                <CheckBox mnemonicParsing="false" text="5km Малая дистанция ($20)" textFill="#505050">
+                                                    <font>
+                                                        <Font size="13.0" />
+                                                    </font>
+                                                </CheckBox>
+                                            </children>
+                                        </VBox>
+                                        <Label text="Детали спонсорства" textFill="#787878">
+                                            <font>
+                                                <Font name="System Bold" size="16.0" />
+                                            </font>
+                                            <VBox.margin>
+                                                <Insets top="6.0" />
+                                            </VBox.margin>
+                                        </Label>
+                                        <GridPane hgap="10.0" vgap="10.0">
+                                            <columnConstraints>
+                                                <ColumnConstraints halignment="RIGHT" minWidth="105.0" prefWidth="110.0" />
+                                                <ColumnConstraints minWidth="185.0" prefWidth="195.0" />
+                                                <ColumnConstraints minWidth="30.0" prefWidth="30.0" />
+                                            </columnConstraints>
+                                            <rowConstraints>
+                                                <RowConstraints minHeight="30.0" prefHeight="30.0" />
+                                                <RowConstraints minHeight="30.0" prefHeight="30.0" />
+                                                <RowConstraints minHeight="42.0" prefHeight="42.0" />
+                                            </rowConstraints>
+                                            <children>
+                                                <Label text="Взнос:" textFill="#505050" />
+                                                <ComboBox opacity="0.7" prefWidth="195.0" promptText="Фонд кошек" style="-fx-background-color: #FFFFFF; -fx-border-color: #B4B4B4; -fx-border-radius: 3; -fx-font-style: italic; -fx-prompt-text-fill: #9E9E9E; -fx-text-fill: #9E9E9E;" GridPane.columnIndex="1">
+                                                    <items>
+                                                        <FXCollections fx:factory="observableArrayList">
+                                                            <String fx:value="Фонд кошек" />
+                                                            <String fx:value="Фонд защиты животных" />
+                                                            <String fx:value="Красный Крест" />
+                                                        </FXCollections>
+                                                    </items>
+                                                </ComboBox>
+                                                <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="25.0" style="-fx-background-color: #FFD700; -fx-font-weight: bold; -fx-background-color: #FFFFFF; -fx-border-color: #F4C542; -fx-border-width: 1.5;" GridPane.columnIndex="2" />
+                                                <Label text="Сумма взноса:" textFill="#505050" GridPane.rowIndex="1" />
+                                                <TextField promptText="\$500" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                <font>
+                                                        <Font name="System Italic" size="13.0" />
+                                                    </font>
+                                                </TextField>
+                                                <HBox alignment="CENTER_LEFT" spacing="15.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                    <children>
+                                                        <Button fx:id="regBtn" mnemonicParsing="false" prefHeight="32.0" prefWidth="105.0" style="-fx-background-radius: 5;" text="Регистрация">
+                                                            <font>
+                                                                <Font name="System Bold" size="13.0" />
+                                                            </font>
+                                                        </Button>
+                                                        <Button fx:id="canBtn" mnemonicParsing="false" prefHeight="32.0" prefWidth="80.0" style="-fx-background-radius: 5;" text="Отмена">
+                                                            <font>
+                                                                <Font name="System Bold" size="13.0" />
+                                                            </font>
+                                                        </Button>
+                                                    </children>
+                                                </HBox>
+                                            </children>
+                                        </GridPane>
+                                    </children>
+                                </VBox>
+                                <VBox alignment="TOP_CENTER" prefWidth="305.0" spacing="12.0">
+                                    <children>
+                                        <Label text="Варианты комплектов" textFill="#787878">
+                                            <font>
+                                                <Font name="System Bold" size="16.0" />
+                                            </font>
+                                        </Label>
+                                        <VBox spacing="10.0">
+                                            <children>
+                                                <VBox alignment="TOP_CENTER" prefWidth="305.0" spacing="12.0">
+                                                    <children>
+                                                        <VBox spacing="12.0">
+                                                            <children>
+                                                                <RadioButton maxHeight="36.0" minHeight="36.0" mnemonicParsing="false" prefHeight="36.0">
+                                                                    <toggleGroup>
+                                                                        <ToggleGroup fx:id="kitGrp" />
+                                                                    </toggleGroup>
+                                                                    <graphic>
+                                                                        <HBox alignment="TOP_LEFT" spacing="4.0">
+                                                                            <children>
+                                                                                <Label minWidth="-Infinity" text="Вариант A ($0):" textFill="#505050">
+                                                                                    <font>
+                                                                                        <Font name="System Bold" size="12.0" />
+                                                                                    </font>
+                                                                                </Label>
+                                                                                <Label text="Номер бегуна +&#10;RFID браслет." textFill="#505050">
+                                                                                    <font>
+                                                                                        <Font size="12.0" />
+                                                                                    </font>
+                                                                                </Label>
+                                                                            </children>
+                                                                        </HBox>
+                                                                    </graphic>
+                                                                </RadioButton>
+                                                                <RadioButton maxHeight="36.0" minHeight="36.0" mnemonicParsing="false" prefHeight="36.0" selected="true" toggleGroup="$kitGrp">
+                                                                    <graphic>
+                                                                        <HBox alignment="TOP_LEFT" spacing="4.0">
+                                                                            <children>
+                                                                                <Label minWidth="-Infinity" text="Вариант B ($20):" textFill="#505050">
+                                                                                    <font>
+                                                                                        <Font name="System Bold" size="12.0" />
+                                                                                    </font>
+                                                                                </Label>
+                                                                                <Label text="вариант A +&#10;бейсболка + бутылка воды." textFill="#505050">
+                                                                                    <font>
+                                                                                        <Font size="12.0" />
+                                                                                    </font>
+                                                                                </Label>
+                                                                            </children>
+                                                                        </HBox>
+                                                                    </graphic>
+                                                                </RadioButton>
+                                                                <RadioButton maxHeight="36.0" minHeight="36.0" mnemonicParsing="false" prefHeight="36.0" toggleGroup="$kitGrp">
+                                                                    <graphic>
+                                                                        <HBox alignment="TOP_LEFT" spacing="4.0">
+                                                                            <children>
+                                                                                <Label minWidth="-Infinity" text="Вариант C ($45):" textFill="#505050">
+                                                                                    <font>
+                                                                                        <Font name="System Bold" size="12.0" />
+                                                                                    </font>
+                                                                                </Label>
+                                                                                <Label text="Вариант B&#10;+футболка + сувенирный буклет." textFill="#505050">
+                                                                                    <font>
+                                                                                        <Font size="12.0" />
+                                                                                    </font>
+                                                                                </Label>
+                                                                            </children>
+                                                                        </HBox>
+                                                                    </graphic>
+                                                                </RadioButton>
+                                                            </children>
+                                                        </VBox>
+                                                    </children>
+                                                </VBox>
+                                            </children>
+                                        </VBox>
+                                        <Label text="Регистрационный взнос" textFill="#787878">
+                                            <font>
+                                                <Font name="System Bold" size="16.0" />
+                                            </font>
+                                            <VBox.margin>
+                                                <Insets top="18.0" />
+                                            </VBox.margin>
+                                        </Label>
+                                        <Label text="\$185" textFill="#787878">
+                                        <font>
+                                                <Font size="46.0" />
+                                            </font>
+                                        </Label>
+                                    </children>
+                                </VBox>
+                            </children>
+                            <VBox.margin>
+                                <Insets top="8.0" />
+                            </VBox.margin>
+                        </HBox>
+                    </children>
+                    <padding>
+                        <Insets bottom="12.0" left="20.0" right="20.0" top="15.0" />
+                    </padding>
+                </VBox>
+            </center>
+            <bottom>
+                <HBox alignment="CENTER" prefHeight="40.0" style="-fx-background-color: #505050;" BorderPane.alignment="CENTER">
+                    <children>
+                        <Label text="18 дней 8 часов и 17 минут до старта марафона!" textFill="WHITE">
+                            <font>
+                                <Font size="14.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </HBox>
+            </bottom>
+        </BorderPane>
+    </children>
+</AnchorPane>
