@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:padding="16dp">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Задание 2: Прямоугольник"
+    android:textSize="18sp"
+    android:textStyle="bold" />
+
+<EditText
+    android:id="@+id/etX1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:hint="Введите x1"
+    android:inputType="numberDecimal|numberSigned" />
+
+<EditText
+    android:id="@+id/etY1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Введите y1"
+    android:inputType="numberDecimal|numberSigned" />
+
+<EditText
+    android:id="@+id/etX2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Введите x2"
+    android:inputType="numberDecimal|numberSigned" />
+
+<EditText
+    android:id="@+id/etY2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Введите y2"
+    android:inputType="numberDecimal|numberSigned" />
+
+<Button
+    android:id="@+id/btnCalc2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:text="Вычислить" />
+
+<TextView
+    android:id="@+id/tvResult2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:text="Результат: "
+    android:textSize="16sp" />
+
+</LinearLayout>
